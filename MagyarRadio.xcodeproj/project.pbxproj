@@ -1,0 +1,365 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4085FC7C2BFE000000A1B2E2 /* MagyarRadioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4085FC6E2BFE000000A1B2D4 /* MagyarRadioApp.swift */; };
+		4085FC7D2BFE000000A1B2E3 /* RadioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4085FC6F2BFE000000A1B2D5 /* RadioPlayer.swift */; };
+		4085FC7E2BFE000000A1B2E4 /* RadioStation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4085FC702BFE000000A1B2D6 /* RadioStation.swift */; };
+		4085FC7F2BFE000000A1B2E5 /* SleepTimer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4085FC712BFE000000A1B2D7 /* SleepTimer.swift */; };
+		4085FC802BFE000000A1B2E6 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4085FC722BFE000000A1B2D8 /* MenuBarView.swift */; };
+		4085FC812BFE000000A1B2E7 /* StationPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4085FC732BFE000000A1B2D9 /* StationPickerView.swift */; };
+		4085FC822BFE000000A1B2E8 /* VolumeSliderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4085FC742BFE000000A1B2DA /* VolumeSliderView.swift */; };
+		4085FC832BFE000000A1B2E9 /* SleepTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4085FC752BFE000000A1B2DB /* SleepTimerView.swift */; };
+		4085FC842BFE000000A1B2EA /* NowPlayingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4085FC762BFE000000A1B2DC /* NowPlayingView.swift */; };
+		4085FC852BFE000000A1B2EB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4085FC772BFE000000A1B2DD /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		4085FC6D2BFE000000A1B2D3 /* MagyarRadio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MagyarRadio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4085FC6E2BFE000000A1B2D4 /* MagyarRadioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MagyarRadioApp.swift; sourceTree = "<group>"; };
+		4085FC6F2BFE000000A1B2D5 /* RadioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioPlayer.swift; sourceTree = "<group>"; };
+		4085FC702BFE000000A1B2D6 /* RadioStation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioStation.swift; sourceTree = "<group>"; };
+		4085FC712BFE000000A1B2D7 /* SleepTimer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepTimer.swift; sourceTree = "<group>"; };
+		4085FC722BFE000000A1B2D8 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		4085FC732BFE000000A1B2D9 /* StationPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StationPickerView.swift; sourceTree = "<group>"; };
+		4085FC742BFE000000A1B2DA /* VolumeSliderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VolumeSliderView.swift; sourceTree = "<group>"; };
+		4085FC752BFE000000A1B2DB /* SleepTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepTimerView.swift; sourceTree = "<group>"; };
+		4085FC762BFE000000A1B2DC /* NowPlayingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingView.swift; sourceTree = "<group>"; };
+		4085FC772BFE000000A1B2DD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4085FC782BFE000000A1B2DE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		4085FC792BFE000000A1B2DF /* MagyarRadio.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MagyarRadio.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4085FC652BFE000000A1B2CB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4085FC5E2BFE000000A1B2C4 = {
+			isa = PBXGroup;
+			children = (
+				4085FC5F2BFE000000A1B2C5 /* MagyarRadio */,
+				4085FC612BFE000000A1B2C7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4085FC5F2BFE000000A1B2C5 /* MagyarRadio */ = {
+			isa = PBXGroup;
+			children = (
+				4085FC6E2BFE000000A1B2D4 /* MagyarRadioApp.swift */,
+				4085FC6F2BFE000000A1B2D5 /* RadioPlayer.swift */,
+				4085FC702BFE000000A1B2D6 /* RadioStation.swift */,
+				4085FC712BFE000000A1B2D7 /* SleepTimer.swift */,
+				4085FC602BFE000000A1B2C6 /* Views */,
+				4085FC772BFE000000A1B2DD /* Assets.xcassets */,
+				4085FC782BFE000000A1B2DE /* Info.plist */,
+				4085FC792BFE000000A1B2DF /* MagyarRadio.entitlements */,
+			);
+			path = MagyarRadio;
+			sourceTree = "<group>";
+		};
+		4085FC602BFE000000A1B2C6 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				4085FC722BFE000000A1B2D8 /* MenuBarView.swift */,
+				4085FC732BFE000000A1B2D9 /* StationPickerView.swift */,
+				4085FC742BFE000000A1B2DA /* VolumeSliderView.swift */,
+				4085FC752BFE000000A1B2DB /* SleepTimerView.swift */,
+				4085FC762BFE000000A1B2DC /* NowPlayingView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4085FC612BFE000000A1B2C7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4085FC6D2BFE000000A1B2D3 /* MagyarRadio.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4085FC632BFE000000A1B2C9 /* MagyarRadio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4085FC682BFE000000A1B2CE /* Build configuration list for PBXNativeTarget "MagyarRadio" */;
+			buildPhases = (
+				4085FC642BFE000000A1B2CA /* Sources */,
+				4085FC652BFE000000A1B2CB /* Frameworks */,
+				4085FC662BFE000000A1B2CC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MagyarRadio;
+			productName = MagyarRadio;
+			productReference = 4085FC6D2BFE000000A1B2D3 /* MagyarRadio.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4085FC5D2BFE000000A1B2C3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					4085FC632BFE000000A1B2C9 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 4085FC672BFE000000A1B2CD /* Build configuration list for PBXProject "MagyarRadio" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				hu,
+			);
+			mainGroup = 4085FC5E2BFE000000A1B2C4;
+			productRefGroup = 4085FC612BFE000000A1B2C7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4085FC632BFE000000A1B2C9 /* MagyarRadio */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4085FC662BFE000000A1B2CC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4085FC852BFE000000A1B2EB /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4085FC642BFE000000A1B2CA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4085FC7C2BFE000000A1B2E2 /* MagyarRadioApp.swift in Sources */,
+				4085FC7D2BFE000000A1B2E3 /* RadioPlayer.swift in Sources */,
+				4085FC7E2BFE000000A1B2E4 /* RadioStation.swift in Sources */,
+				4085FC7F2BFE000000A1B2E5 /* SleepTimer.swift in Sources */,
+				4085FC802BFE000000A1B2E6 /* MenuBarView.swift in Sources */,
+				4085FC812BFE000000A1B2E7 /* StationPickerView.swift in Sources */,
+				4085FC822BFE000000A1B2E8 /* VolumeSliderView.swift in Sources */,
+				4085FC832BFE000000A1B2E9 /* SleepTimerView.swift in Sources */,
+				4085FC842BFE000000A1B2EA /* NowPlayingView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4085FC692BFE000000A1B2CF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4085FC6A2BFE000000A1B2D0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		4085FC6B2BFE000000A1B2D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MagyarRadio/MagyarRadio.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MagyarRadio/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.magyarradio.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4085FC6C2BFE000000A1B2D2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MagyarRadio/MagyarRadio.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MagyarRadio/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.magyarradio.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4085FC672BFE000000A1B2CD /* Build configuration list for PBXProject "MagyarRadio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4085FC692BFE000000A1B2CF /* Debug */,
+				4085FC6A2BFE000000A1B2D0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4085FC682BFE000000A1B2CE /* Build configuration list for PBXNativeTarget "MagyarRadio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4085FC6B2BFE000000A1B2D1 /* Debug */,
+				4085FC6C2BFE000000A1B2D2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4085FC5D2BFE000000A1B2C3 /* Project object */;
+}
